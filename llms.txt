@@ -1,0 +1,54 @@
+# Flag-Equivariant Phantom Codes
+
+Binary CSS phantom qLDPC codes: the full in-block logical CNOT group acts by
+physical-qubit permutations, with constant check weight and degree and an
+exact growing-distance regime at the leading quadratic length exponent of
+the known CSS converse.
+
+Canonical entrypoints:
+- README.md: question, result, example parameters, method, routes, scope.
+- science/README.md: model, main theorem and connected proof route.
+- science/02_flag_seed.md: complete flags, equality and parity checks, exact
+  repeated-simplex kernel, flag count and Tanner equivariance.
+- science/03_hypergraph_product.md: HGP matrices, homology quotients, exact
+  dimensions and distances, bounded check weights and total degree.
+- science/04_logical_action.md: row and column permutations, logical dual
+  action and phases, implementation of a linear reversible circuit.
+- science/05_parameter_frontier.md: length-distance choices, examples, known
+  lower bound and sharp leading coefficient.
+- science/06_prior_work_and_limits.md: scientific attribution and scope.
+- references/README.md and references/bibliography.bib: primary literature;
+  inherited mechanisms, closest-model comparisons and educational anchor.
+- verification/README.md: what the finite checks actually establish.
+- verification/run_all.py: deterministic standard-library check entrypoint.
+
+Learning entrypoints:
+- learning/MILESTONES.md: exactly 30 project-intrinsic milestones M01–M30.
+- learning/QLDPC_BRIDGE.md: one verified educational anchor, Breuckmann and
+  Eberhardt (2021), notation and project-specific connections.
+
+Reader routes:
+- Story: README.md then science/README.md and science/05_parameter_frontier.md.
+- Proof: science/02_flag_seed.md, science/03_hypergraph_product.md, then
+  science/04_logical_action.md and science/05_parameter_frontier.md.
+- Learning: learning/QLDPC_BRIDGE.md alongside the milestone map.
+- Reproduction: verification/README.md, python3 verification/run_all.py.
+
+Preserve these distinctions:
+- k>=3 for the headline L=2^k regime, N is physical quantum block length, m
+  and r are the seed column and row counts, M is the number of flags.
+- Checks may be redundant; weight and total qubit degree are counted on
+  the chosen complete sparse presentation, not just an independent basis.
+- Exact distance is min(seed distance, repetition length); L=2^k and
+  L=seed distance are distinct large-length regimes.
+- The sharp leading coefficient concerns the prior CSS lower bound for
+  constant check-weight and d greater than that bound. No exact optimal
+  constants, optimal distance for each length, or positive rate are claimed.
+- This repeated-simplex product is compatible with He et al.'s classification.
+  Credit Tillich–Zémor, Koh et al., Mao et al. and the related flag/Steinberg
+  and subsystem constructions. The new ingredient is the mixed-panel sparse
+  Tanner presentation with full equivariance and attainable scaling.
+- Logical CNOT action is full GL(k,2), not all Clifford gates. Physical
+  relabelling is a model; constrained physical swaps and decoding are not free.
+- Finite checks verify algebraic instances and action, not general distance
+  enumeration, a noise threshold, or independent peer review.
