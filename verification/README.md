@@ -27,10 +27,8 @@ The two-qubit boundary case with repetition length two is tested as well. Its co
 
 ## Verified finite examples
 
-| Logical qubits | Flags | Seed columns | Seed checks | Seed rank | Seed distance | Repetition length | HGP parameters from the distance theorem |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
-| 3 | 21 | 42 | 49 | 39 | 24 | 8 | [[679,3,8]] |
-| 4 | 315 | 945 | 1,365 | 941 | 504 | 16 | [[35,595,4,16]] |
+- **Three logical qubits:** 21 flags, 42 seed columns, 49 seed checks, seed rank 39 and seed distance 24. Repetition length 8 gives HGP parameters [[679,3,8]].
+- **Four logical qubits:** 315 flags, 945 seed columns, 1,365 seed checks, seed rank 941 and seed distance 504. Repetition length 16 gives HGP parameters [[35595,4,16]].
 
 For the three-qubit example, the exact X- and Z-check ranks are 382 and 294; the maximum selected check weight and total qubit incidence are both five.
 
